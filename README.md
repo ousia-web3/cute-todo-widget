@@ -30,6 +30,13 @@ npm install
 npm start
 ```
 
+## 다운로드 (Windows)
+
+미리 빌드된 설치 파일은 GitHub Releases에서 받을 수 있습니다.
+
+- [Mellow Todo 0.1.0 릴리스](https://github.com/ousia-web3/cute-todo-widget/releases/tag/v0.1.0)
+- `Mellow Todo Setup 0.1.0.exe` — 설치형 (바탕화면/시작 메뉴 바로가기 생성)
+
 ## 설치 파일 만들기
 
 ```powershell
