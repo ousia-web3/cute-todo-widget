@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mellow Todo</title>
+    <link rel="icon" href="../assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="widget-shell is-collapsed">
+    <main class="widget" aria-label="Mellow Todo floating widget">
+      <section class="balloon" aria-label="To-do list">
+        <header class="panel-header">
+          <div>
+            <p class="kicker">오늘의 작은 정리</p>
+            <h1>할 일이 최고다!</h1>
+          </div>
+          <button class="icon-button close-panel" type="button" title="접기" aria-label="접기">×</button>
+        </header>
+
+        <form class="add-form" autocomplete="off">
+          <select class="day-input" aria-label="요일">
+            <option>월</option>
+            <option>화</option>
+            <option>수</option>
+            <option>목</option>
+            <option>금</option>
+            <option>토</option>
+            <option>일</option>
+          </select>
+          <input class="task-input" type="text" placeholder="새 할 일 적기" aria-label="새 할 일" />
+          <button class="icon-button add-task" type="submit" title="추가" aria-label="추가">+</button>
+        </form>
+
+        <ol class="todo-list" aria-label="할 일 목록"></ol>
+
+        <footer class="panel-footer">
+          <span class="progress-copy"></span>
+          <button class="text-button clear-done" type="button">완료 정리</button>
+        </footer>
+      </section>
+
+      <button class="launcher" type="button" aria-label="Mellow Todo 열기">
+        <img class="launcher-image" src="../assets/launcher-icon.png" alt="" draggable="false" />
+      </button>
+    </main>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>

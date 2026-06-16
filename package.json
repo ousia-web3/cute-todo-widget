@@ -1,0 +1,48 @@
+{
+  "name": "cute-todo-widget",
+  "version": "0.1.0",
+  "description": "A cute floating desktop to-do widget with a balloon panel.",
+  "main": "main.js",
+  "private": true,
+  "author": "Jarvis",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check main.js && node --check preload.js && node --check src/renderer.js",
+    "dist": "electron-builder --win nsis portable"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "local.jarvis.cute-todo-widget",
+    "productName": "Mellow Todo",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "assets/launcher-icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "installerIcon": "assets/launcher-icon.ico",
+      "uninstallerIcon": "assets/launcher-icon.ico",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Mellow Todo"
+    }
+  }
+}
